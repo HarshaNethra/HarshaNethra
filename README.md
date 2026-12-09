@@ -60,31 +60,8 @@ A cloud-native voting application built using an event-driven, serverless AWS ar
 
 `AWS` `Lambda` `API Gateway` `DynamoDB` `Cognito` `EC2`
 
-### 2. [Warehouse Intelligence Platform](https://github.com/HarshaNethra/Warehouse-Intelligence-Platform)
 
-An AI-powered video intelligence platform designed to identify unsafe warehouse handling behaviors and provide operational insights.
-
-- Object detection and multi-object tracking using YOLO11 and ByteTrack.
-- Kinematic analysis for identifying potentially unsafe handling behaviors.
-- FastAPI backend with React and TypeScript frontend.
-- AI-powered supervisor assistant using Google Gemini.
-- Incident storage and analytics using PostgreSQL.
-
-`Python` `FastAPI` `React` `TypeScript` `YOLO` `OpenCV` `PostgreSQL` `Gemini`
-
-### 3. [Text-to-SQL Schema Linker](https://github.com/HarshaNethra/Text-to-SQL-Schema-Linker)
-
-An intelligent schema-linking and reduction engine that helps LLMs generate SQL queries using relevant database schema information instead of the entire schema.
-
-- Four-factor schema relevance scoring.
-- Lexical similarity and semantic embeddings.
-- Foreign-key graph traversal for join-path resolution.
-- Baseline vs. proposed pipeline comparison.
-- Benchmarking using the Spider dataset.
-
-`Python` `Google Gemini` `SentenceTransformers` `SQLite` `NLP`
-
-### 4. [Student Management API](https://github.com/HarshaNethra/Student-Management-API)
+### 2. [Student Management API](https://github.com/HarshaNethra/Student-Management-API)
 
 A RESTful student management application built using Spring Boot and PostgreSQL.
 
