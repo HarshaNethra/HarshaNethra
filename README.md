@@ -89,9 +89,3 @@ Interested in contributing to projects involving backend engineering, developer 
 - **Backend Engineering:** Spring Boot, REST API design, database optimization, and system design.
 - **Cloud & DevOps:** AWS, Linux, Docker, Infrastructure as Code, and deployment automation.
 - **AI Engineering:** LLM applications, RAG, local AI models, and intelligent agents.
-
----
-
-<p align="center">
-  <i>Building things, breaking things, and understanding how they work.</i>
-</p>
